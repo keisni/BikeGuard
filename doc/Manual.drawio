@@ -1,9 +1,124 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="-8MKaizgUlLWtG8wCrMG">
-    <mxGraphModel>
+    <mxGraphModel dx="1201" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="zX9scST1HM4FShSye8QR-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="进入手动模式" vertex="1">
+          <mxGeometry height="30" width="110" x="275" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-3" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="245" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-4" edge="1" parent="1" source="zX9scST1HM4FShSye8QR-3" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-7" connectable="0" parent="1" style="group;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;container=0;" value="" vertex="1">
+          <mxGeometry height="80" width="140" x="190" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-8" connectable="0" parent="1" style="group;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" value="" vertex="1">
+          <mxGeometry height="80" width="140" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-11" edge="1" parent="1" source="zX9scST1HM4FShSye8QR-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zX9scST1HM4FShSye8QR-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="360" />
+              <mxPoint x="360" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-12" connectable="0" parent="zX9scST1HM4FShSye8QR-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按左键" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-1" as="geometry">
+            <mxPoint x="22" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-17" connectable="0" parent="zX9scST1HM4FShSye8QR-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按右键" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-1" as="geometry">
+            <mxPoint x="22" y="179" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-23" connectable="0" parent="zX9scST1HM4FShSye8QR-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按左键" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-1" as="geometry">
+            <mxPoint x="22" y="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-26" connectable="0" parent="zX9scST1HM4FShSye8QR-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按右键" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-1" as="geometry">
+            <mxPoint x="22" y="139" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zX9scST1HM4FShSye8QR-15">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="410" />
+              <mxPoint x="360" y="460" />
+            </Array>
+            <mxPoint x="330" y="410" as="sourcePoint" />
+            <mxPoint x="480" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="340" as="sourcePoint" />
+            <mxPoint x="598" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-19" connectable="0" parent="zX9scST1HM4FShSye8QR-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按右键" vertex="1">
+          <mxGeometry relative="1" x="-0.1667" y="-3" as="geometry">
+            <mxPoint x="35" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-22" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="-0.1364" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="302" />
+              <mxPoint x="370" y="372" />
+            </Array>
+            <mxPoint x="480" y="302" as="sourcePoint" />
+            <mxPoint x="330" y="372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="447" />
+              <mxPoint x="370" y="397" />
+            </Array>
+            <mxPoint x="480" y="447" as="sourcePoint" />
+            <mxPoint x="330" y="397" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-9" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;gradientColor=#ffd966;" value="左灯闪烁" vertex="1">
+          <mxGeometry height="40" width="140" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-10" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="右灯关闭" vertex="1">
+          <mxGeometry height="40" width="140" x="480" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-20" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="514" y="400" as="sourcePoint" />
+            <mxPoint x="514" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-21" connectable="0" parent="zX9scST1HM4FShSye8QR-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="短按左键" vertex="1">
+          <mxGeometry relative="1" y="2" as="geometry">
+            <mxPoint x="-28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-14" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="左灯关闭" vertex="1">
+          <mxGeometry height="40" width="140" x="480" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-15" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#fff2cc;gradientColor=#ffd966;strokeColor=#d6b656;" value="右灯闪烁" vertex="1">
+          <mxGeometry height="40" width="140" x="480" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-5" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="左灯关闭" vertex="1">
+          <mxGeometry height="40" width="140" x="190" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zX9scST1HM4FShSye8QR-6" parent="1" style="html=1;align=center;verticalAlign=middle;rounded=1;absoluteArcSize=1;arcSize=10;dashed=1;whiteSpace=wrap;roundedPerimeter=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;" value="右灯关闭" vertex="1">
+          <mxGeometry height="40" width="140" x="190" y="380" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
