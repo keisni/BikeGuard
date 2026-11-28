@@ -1,0 +1,207 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Page-1" id="hpFPNDUV6Luu8mPLsbBj">
+    <mxGraphModel dx="1001" dy="637" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="360" width="590" x="210" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-5" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="92" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-6" edge="1" parent="1" source="tOe-lTkhbcDk5-XmRWB4-5" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=-4;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="tOe-lTkhbcDk5-XmRWB4-10" value="">
+          <mxGeometry relative="1" x="0.0444" as="geometry">
+            <mxPoint x="83" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="上电复位" vertex="1">
+          <mxGeometry height="30" width="60" x="122" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-29" edge="1" parent="1" source="tOe-lTkhbcDk5-XmRWB4-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOe-lTkhbcDk5-XmRWB4-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-30" connectable="0" parent="tOe-lTkhbcDk5-XmRWB4-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="长按左键3秒（开机）" vertex="1">
+          <mxGeometry relative="1" x="-0.5574" y="2" as="geometry">
+            <mxPoint x="34" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-32" connectable="0" parent="tOe-lTkhbcDk5-XmRWB4-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="长按左键3秒（关机）" vertex="1">
+          <mxGeometry relative="1" x="-0.5574" y="2" as="geometry">
+            <mxPoint x="-76" y="132" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-10" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;" value="待机状态（休眠/关机）" vertex="1">
+          <mxGeometry height="120" width="174" x="20" y="180" as="geometry">
+            <mxRectangle height="30" width="160" x="20" y="180" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-11" parent="tOe-lTkhbcDk5-XmRWB4-10" style="text;strokeColor=#36393d;fillColor=#eeeeee;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;OLED熄灭&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="174" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-12" parent="tOe-lTkhbcDk5-XmRWB4-10" style="text;strokeColor=#36393d;fillColor=#eeeeee;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;转向灯全部关闭&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="174" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-13" parent="tOe-lTkhbcDk5-XmRWB4-10" style="text;strokeColor=#36393d;fillColor=#eeeeee;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;不检测传感器，低功耗待机&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="174" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-31" edge="1" parent="1" source="tOe-lTkhbcDk5-XmRWB4-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOe-lTkhbcDk5-XmRWB4-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-25" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="手动模式（开机默认）" vertex="1">
+          <mxGeometry height="120" width="210" x="221" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-26" parent="tOe-lTkhbcDk5-XmRWB4-25" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="短按左键：开左转向灯" vertex="1">
+          <mxGeometry height="30" width="210" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-27" parent="tOe-lTkhbcDk5-XmRWB4-25" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="短按右键：开右转向灯" vertex="1">
+          <mxGeometry height="30" width="210" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-28" parent="tOe-lTkhbcDk5-XmRWB4-25" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;OLED显示：MODE：MANUAL|车速&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="210" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-41" edge="1" parent="1" source="tOe-lTkhbcDk5-XmRWB4-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="459.79" y="339.9999999999999" as="sourcePoint" />
+            <mxPoint x="520" y="344.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-42" connectable="0" parent="tOe-lTkhbcDk5-XmRWB4-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="长按右键3秒&lt;div&gt;（切至自动模式）&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2632" y="-1" as="geometry">
+            <mxPoint x="12" y="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-45" connectable="0" parent="tOe-lTkhbcDk5-XmRWB4-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="长按右键3秒&lt;div&gt;（切回手动模式）&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2632" y="-1" as="geometry">
+            <mxPoint x="12" y="47" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-43" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryPerimeter=0;" target="tOe-lTkhbcDk5-XmRWB4-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="374.9999999999999" as="sourcePoint" />
+            <mxPoint x="460" y="378" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-46" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" value="自动模式（智能感应）" vertex="1">
+          <mxGeometry height="120" width="270" x="520" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-47" parent="tOe-lTkhbcDk5-XmRWB4-46" style="text;strokeColor=#36393d;fillColor=#cdeb8b;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="短按左键：减小判断阈值（更不容易开灯）" vertex="1">
+          <mxGeometry height="30" width="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-48" parent="tOe-lTkhbcDk5-XmRWB4-46" style="text;strokeColor=#36393d;fillColor=#cdeb8b;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="短按右键：增加判断阈值（更容易开灯）" vertex="1">
+          <mxGeometry height="30" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-49" parent="tOe-lTkhbcDk5-XmRWB4-46" style="text;strokeColor=#36393d;fillColor=#cdeb8b;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="OLED显示：MODE：AUTO|车速|阈值|角速度" vertex="1">
+          <mxGeometry height="30" width="270" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tOe-lTkhbcDk5-XmRWB4-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="运行状态" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Ck8ZkhUIrKQ0tsyHSAmg" name="Page-2">
+    <mxGraphModel dx="1201" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-13" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vu4T0RsuyQ58FzQT1-IC-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-32" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO 6/10&lt;div&gt;控制左右灯闪烁&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.08" y="-1" as="geometry">
+            <mxPoint x="-198" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-19" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.566;exitY=-0.001;exitDx=0;exitDy=0;" target="vu4T0RsuyQ58FzQT1-IC-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="224.3999999999999" as="sourcePoint" />
+            <mxPoint x="480" y="130.03265306122447" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-21" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO 4/5&lt;div&gt;显示刷新&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3177" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-20" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.612;exitY=1.073;exitDx=0;exitDy=0;" target="vu4T0RsuyQ58FzQT1-IC-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="429.9999999999999" as="sourcePoint" />
+            <mxPoint x="490" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-22" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO 0/1&lt;div&gt;车速/角速度数据&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2825" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#66FFB3;" value="ESP32-C3&lt;div&gt;开发板&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-8" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vu4T0RsuyQ58FzQT1-IC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-9" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO 2&lt;div&gt;轮子转一圈的信号&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3879" y="-3" as="geometry">
+            <mxPoint y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#99CCFF;" value="A3144&amp;nbsp;&lt;div&gt;霍尔传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-11" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vu4T0RsuyQ58FzQT1-IC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-12" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO 4/5&lt;div&gt;转弯角速度信号&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2111" y="2" as="geometry">
+            <mxPoint x="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#99CCFF;" value="BNO085&amp;nbsp;&lt;div&gt;姿态传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-16" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vu4T0RsuyQ58FzQT1-IC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-17" connectable="0" parent="vu4T0RsuyQ58FzQT1-IC-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPIO19/18&lt;div&gt;按钮按下/抬起信号&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.408" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#99CCFF;" value="左 / 右控制按键" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FFFF66;" value="OLED&lt;div&gt;显示屏&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FFFF66;" value="左 / 右 12V 转向灯" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FFFF66;" value="HC-05&amp;nbsp;&lt;div&gt;蓝牙模块&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-24" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.436;entryY=0.999;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;fillColor=#FF9999;strokeColor=#FF6666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="vu4T0RsuyQ58FzQT1-IC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FF99FF;" value="单节锂电池&lt;div&gt;充放电一体模块&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="272" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-27" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fillColor=#FF9999;strokeColor=#FF6666;dashed=1;dashPattern=8 8;" target="vu4T0RsuyQ58FzQT1-IC-6">
+          <mxGeometry relative="1" x="-0.1111" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FF99FF;" value="3节串联锂电池盒" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-29" edge="1" parent="1" source="vu4T0RsuyQ58FzQT1-IC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="vu4T0RsuyQ58FzQT1-IC-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="310" as="sourcePoint" />
+            <mxPoint x="670" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vu4T0RsuyQ58FzQT1-IC-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FFFF66;" value="MOS管驱动模块" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
